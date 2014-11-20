@@ -1,4 +1,4 @@
-Zakładam, że zrobiliśmy już commita, w którym zmieniamy plik "nasz_plik" i mamy problem z automatycznym wysłaniem zmian za pomocą przycisku 'Sync'. Otwieramy konsolę gita z menu 'tools and options' -> 'Open in Git Shell'.
+Zakładam, że zrobiliśmy już commita, w którym zmieniamy plik "nasz_plik" i mamy problem z automatycznym wysłaniem zmian za pomocą przycisku 'Sync'. Otwieramy konsolę gita z menu 'tools and options' (symbol trybika w prawym górnym rogu) -> 'Open in Git Shell'.
 Pobieramy najnowsze zmiany z sieci.
 
 `git pull --rebase`
@@ -21,6 +21,6 @@ Jeżeli wszystko jest tak, jak chcieliśmy, możemy kontynuować rebase'a.
 
 `git rebase --continue`
 
-Jeżeli wszystko się powiodło, to można wysłać zmiany do sieci. W przeciwnym wypadku wracamy do punktu oznaczonego gwiazdką (*).
+Jeżeli wszystko się powiodło, to można wysłać zmiany do sieci. W przeciwnym wypadku wracamy do punktu oznaczonego gwiazdką.
 
 `git push`
