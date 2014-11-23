@@ -10,6 +10,7 @@ git checkout nasza_gałąź
 > modyfikacja interesujących nas plików
 
 ```
+notepad.exe nasz_plik
 git add nasz_plik
 git commit
 git pull --rebase
