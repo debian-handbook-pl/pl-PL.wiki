@@ -5,7 +5,7 @@ Komendy do poprawnej synchronizacji z wersją zdalną:
 > jeżeli jeszcze nie jesteśmy na poprawnej gałęzi
 
 ```
-git checkout nasza_gałąź
+git checkout gałąź_robocza
 ```
 > modyfikacja interesujących nas plików
 
