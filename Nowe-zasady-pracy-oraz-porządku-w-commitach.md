@@ -15,7 +15,12 @@ Translation of chapter n #i [p%]
 ```
 
 gdzie *n* to numer rozdziału, *i* to numer jego _meta issue_, a *p* to procent ukończenia tłumaczenia pliku **wskazany przez Poedita w pasku stanu**.
-W opisie commita można np. opisać dokładniej zakres ciągów, które się przetłumaczyło, dopisać swoje uwagi etc.
+W opisie commita można np. opisać dokładniej zakres ciągów, które się przetłumaczyło, dopisać swoje uwagi etc. Jeżeli zmiany w naszym commit'cie przekraczają jedną z magicznych granic procentowych (por. "Podział pracy"), to w opisie można dodać numer issue odpowiadający temu kamieniowi milowemu, np.:
+```
+Translation of chapter 6 #11 [53%]
+
+This commit resolves #33
+```
 
 * W przypadku recenzji ma mieć taki układ:
 
