@@ -14,12 +14,12 @@ Porządek w commitach polega na odpowiednim ich nazywaniu.
 Translation of chapter n #i [p%]
 ```
 
-gdzie *n* to numer rozdziału, *i* to numer jego _meta issue_, a *p* to procent ukończenia tłumaczenia pliku **wskazany przez Poedita w pasku stanu**.
-W opisie commita można np. opisać dokładniej zakres ciągów, które się przetłumaczyło, dopisać swoje uwagi etc. Jeżeli zmiany w naszym commit'cie przekraczają jedną z magicznych granic procentowych (por. "Podział pracy"), to w opisie można dodać numer issue odpowiadający temu kamieniowi milowemu, np.:
+gdzie *n* to numer rozdziału, *i* to numer jego _meta_ issue, a *p* to procent ukończenia tłumaczenia pliku **wskazany przez Poedita w pasku stanu**.
+W opisie commita można np. opisać dokładniej zakres ciągów, które się przetłumaczyło, dopisać swoje uwagi etc. Jeżeli zmiany w naszym commit'cie przekraczają jedną z magicznych granic procentowych (por. "Podział pracy"), to w opisie można dodać numer issue odpowiadający tej granicy. Na przykład jeżeli commitujemy zmiany zawierające w przedziale dwa etapy procentowe (było ukończone dokładnie 25%, teraz będzie 83%, czyli zamykamy issue dla 50% i dla 75%), to commit będzie wyglądał tak:
 ```
-Translation of chapter 6 #11 [53%]
+Translation of chapter 6 #11 [83%]
 
-This commit resolves #33
+This commit resolves #33 and resolves #42
 ```
 
 * W przypadku recenzji ma mieć taki układ:
