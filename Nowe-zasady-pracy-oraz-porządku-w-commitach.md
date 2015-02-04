@@ -11,25 +11,25 @@ Porządek w commitach polega na odpowiednim ich nazywaniu.
 * W przypadku przekładu ma mieć taki układ:
 
 ```
-Translation of chapter #n [p%]
+Translation of chapter n #i [p%]
 ```
 
-gdzie *n* to numer rozdziału a *p* to procent ukończenia tłumaczenia pliku **wskazany przez Poedita w pasku stanu**.
+gdzie *n* to numer rozdziału, *i* to numer jego _meta issue_, a *p* to procent ukończenia tłumaczenia pliku **wskazany przez Poedita w pasku stanu**.
 W opisie commita można np. opisać dokładniej zakres ciągów, które się przetłumaczyło, dopisać swoje uwagi etc.
 
 * W przypadku recenzji ma mieć taki układ:
 
 ```
-Review of chapter #n [round r]
+Review of chapter n #i [round r]
 ```
 
-gdzie *n* to numer rozdziału poddanego recenzji a *r* to numer przebiegu recenzji(więcej por. dalej).
+gdzie *n* to numer rozdziału poddanego recenzji, *i* to numer jego _meta issue_, a *r* to numer przebiegu recenzji (więcej por. dalej).
 W opisie commita z recenzją można ogólnie odnieść się do tłumaczenia/poprawek z poprzedniego przebiegu (“rundy”) lub wszcząć dyskusję o jakichś palących problemach.
 
 
 ## Wolność to nie dowolność, czyli o XML-owych znacznikach
 
-Krótko i węzłowato: jeżeli w tekście podręcznika widzisz coś takiego <*CośTam*>*InneCoś*<*/CośTam*>, to nie jest to, jak łatwo się domyślić, jakieś zbędne dziwactwo. Są to znaczniki XML. Tekst pomiędzy znakami **<** oraz **>** (tutaj *CośTam*) musi pozostać **niezmieniony**, żeby odpowiednie oprogramowanie mogło znaczniki rozpoznać i coś z nimi zrobić. Przekładamy na polski to co jest treścią znacznika(wewnątrz bloków <…> (tutaj *InneCoś*).
+Krótko i węzłowato: jeżeli w tekście podręcznika widzisz coś takiego <*CośTam*>*InneCoś*<*/CośTam*>, to nie jest to, jak łatwo się domyślić, jakieś zbędne dziwactwo. Są to znaczniki XML. Tekst pomiędzy znakami **<** oraz **>** (tutaj *CośTam*) musi pozostać **niezmieniony**, żeby odpowiednie oprogramowanie mogło znaczniki rozpoznać i coś z nimi zrobić. Przekładamy na polski to co jest treścią znacznika (wewnątrz bloków <…> (tutaj *InneCoś*).
 
 ## Aktualizuj swoje narzędzia - ostrz scyzoryk regularnie
 
@@ -41,7 +41,7 @@ Ze względu na błędy w kodowaniu plików w starszych wersjach Poedita, a takż
 2. Wykonuj commit w odpowiedniej gałęzi - każdy rozdział tłumaczenia/recenzji ma swoją gałąź.
 3. Commituj jedynie plik, z którego nasze cudowne narzędzie ma swoją nazwę - plik .po. Jest to tekstowy plik zawierający nasz “warsztat”. Plik binarny .mo nie jest nam potrzebny a tylko zaśmieca strukturę i dodaje roboty koordynatorowi.
 
-4. Zwróć uwagę na meta-informacje pliku - sprawdź ustawienia Poedita(por. za chwilę) oraz upewnij się, że korzystasz z najnowszej jego wersji. W momencie pisania tego tekstu była to wersja 1.7.4.
+4. Zwróć uwagę na meta-informacje pliku - sprawdź ustawienia Poedita (por. za chwilę) oraz upewnij się, że korzystasz z najnowszej jego wersji. W momencie pisania tego tekstu była to wersja 1.7.4.
 Aby odpowiednio wszystko współdziałało ustalamy jedną (notabene słuszną) konfigurację plików. Aby ją przejrzeć i zmodyfikować wejdź w **File** > **Preferences** > **Advanced**. Zastosuj poniższe ustawienia:
   * *Line endings*: **Unix**
   * **odznacz** *Wrap at*
