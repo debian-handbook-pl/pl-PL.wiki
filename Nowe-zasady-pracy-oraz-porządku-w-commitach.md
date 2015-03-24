@@ -28,7 +28,7 @@ This commit resolves #33 and resolves #42
 Review of chapter n #i [round r]
 ```
 
-gdzie *n* to numer rozdziału poddanego recenzji, *i* to numer jego _meta issue_, a *r* to numer przebiegu recenzji (więcej por. dalej).
+gdzie *n* to numer rozdziału poddanego recenzji, *i* to numer jego _peer review issue_, a *r* to numer przebiegu recenzji (więcej por. dalej).
 W opisie commita z recenzją można ogólnie odnieść się do tłumaczenia/poprawek z poprzedniego przebiegu (“rundy”) lub wszcząć dyskusję o jakichś palących problemach.
 
 
