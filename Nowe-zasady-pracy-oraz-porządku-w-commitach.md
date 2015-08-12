@@ -43,7 +43,9 @@ Ze względu na błędy w kodowaniu plików w starszych wersjach Poedita, a takż
 ## Jak zrobić dobry commit
 
 1. Sprawdź czy posiadasz najnowszą wersję pliku. `Rebase` Twoim przyjacielem jest. Unikaj konfliktów. Jeżeli dojdzie do konfliktu commitów w obrębie Twojego zespołu - pobierz konkurujące wersje plików i scal je za pomocą [programu do porównywania plików](http://en.wikipedia.org/wiki/Comparison_of_file_comparison_tools).
-2. Wykonuj commit w odpowiedniej gałęzi - każdy rozdział tłumaczenia/recenzji ma swoją gałąź.
+
+2. ~~Wykonuj commit w odpowiedniej gałęzi - każdy rozdział tłumaczenia/recenzji ma swoją gałąź.~~ (10. sierpnia 2015 repozytorium zmieniło strukturę)
+
 3. Commituj jedynie plik, z którego nasze cudowne narzędzie ma swoją nazwę - plik .po. Jest to tekstowy plik zawierający nasz “warsztat”. Plik binarny .mo nie jest nam potrzebny a tylko zaśmieca strukturę i dodaje roboty koordynatorowi.
 
 4. Zwróć uwagę na meta-informacje pliku - sprawdź ustawienia Poedita (por. za chwilę) oraz upewnij się, że korzystasz z najnowszej jego wersji. W momencie pisania tego tekstu była to wersja 1.7.4.
