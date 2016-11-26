@@ -9,7 +9,7 @@
 
 **Kultura języka polskiego w pracy tłumacza -- żargon informatyczny a poprawność językowa** (rozwinąć)
 
-* Kultura języka polskiego
+*
 * Społeczna rola tłumacza
 * Żargon informatyczny
 * Poprawność gramatyczna i stylistyczna języka polskiego
